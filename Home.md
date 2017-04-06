@@ -1,3 +1,8 @@
+Refactoring TF_IDF
+Ajustar para calcular média dos pontos em caso de uso de vários vocabulários
+Tooltip HTML
+Permitir usuário ajustar parâmetros OkapiBM25+
+
 
 
 
