@@ -4,6 +4,12 @@ Tooltip HTML
 Permitir usuário ajustar parâmetros OkapiBM25+
 Explicar pontuação por linha / palavra
 
+Utilizando Técnicas de Inteligência Artificial e Processamento de Linguagem Natural para análise de classificação fiscal na TEC brasileira / Nomenclatura Comum do Mercosul
+
+Using NLP and IA to classify products on South American "Mercosul" Harmonized System (HS-NCM)
+
+Palavras-chave / Keywords: NLP, Stem, Bigram, Word2Vec, HS, NCM, Snowball, Java, Python, BM25, TF-IDF.
+
 ******Inclui código do SnowballStemmer******
 
 Sistema de auxílio em Classificação Fiscal
